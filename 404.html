@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Autism with Shrey</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1C479B">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1C479B;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+main{padding:32px 24px;max-width:34em}
+h1{margin:0 0 12px;font-size:clamp(34px,7vw,56px);line-height:1.05;color:#FFF4E0}
+p{margin:0 0 28px;font-size:20px;font-weight:600;line-height:1.5}
+a{display:inline-block;font-weight:800;font-size:19px;color:#0B1628;text-decoration:none;background:#F6CF48;border:3px solid #0B1628;border-radius:16px;padding:14px 28px;box-shadow:6px 6px 0 #0B1628}
+a:hover{translate:-2px -2px;box-shadow:8px 8px 0 #0B1628}
+</style>
+</head>
+<body>
+<main>
+<h1>This page is not here.</h1>
+<p>The link may be old or mistyped. The home page has Shrey's story, our motto and the four jars.</p>
+<a id="home" href="/">Go to the home page</a>
+</main>
+<script>
+/* On a github.io address the site lives one folder down (/name-of-the-site/); on its own domain it lives at "/". */
+(function () {
+  var parts = location.pathname.split('/');
+  var home = /\.github\.io$/.test(location.hostname) && parts[1] ? '/' + parts[1] + '/' : '/';
+  document.getElementById('home').setAttribute('href', home);
+})();
+</script>
+</body>
+</html>
